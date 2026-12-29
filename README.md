@@ -8,25 +8,25 @@ I'm a second-year B.Tech student (4th Semester) at Banasthali Vidyapith, passion
 
 ## 🛠️ Tech Stack & Tools
 
-**💻 Programming Languages**
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,c,cpp&theme=dark](https://skillicons.dev/icons?i=python,c,cpp\&theme=dark)" /> \</p>
-
-**🤖 Robotics, Simulation & Computer Vision**
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=opencv,blender&theme=dark](https://skillicons.dev/icons?i=opencv,blender\&theme=dark)" /> \</p> \<p align="left">   \<img src="[https://img.shields.io/badge/ROS_2-Humble-22314E?style=for-the-badge&logo=ros&logoColor=white](https://img.shields.io/badge/ROS_2-Humble-22314E?style=for-the-badge\&logo=ros\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MuJoCo-Robotics_Simulation-blue?style=for-the-badge](https://img.shields.io/badge/MuJoCo-Robotics_Simulation-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" /> \</p>
-
-**🌐 Web Development**
+### 💻 Programming Languages
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,nodejs,fastapi&theme=dark](https://skillicons.dev/icons?i=html,css,js,nodejs,fastapi\&theme=dark)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp&theme=dark](https://skillicons.dev/icons?i=python,c,cpp\&theme=dark)" />
 \</p>
 
-**⚙️ Development Environment & Tools**
+### 🤖 Robotics, Simulation & Computer Vision
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,bash&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,bash\&theme=dark)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=opencv,blender&theme=dark](https://skillicons.dev/icons?i=opencv,blender\&theme=dark)" /> \</p>
+
+\<p align="left">   \<img src="[https://img.shields.io/badge/ROS_2-Humble-22314E?style=for-the-badge&logo=ros&logoColor=white](https://img.shields.io/badge/ROS_2-Humble-22314E?style=for-the-badge\&logo=ros\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MuJoCo-Robotics_Simulation-blue?style=for-the-badge](https://img.shields.io/badge/MuJoCo-Robotics_Simulation-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" /> \</p>
+
+### 🌐 Web Development
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,nodejs,fastapi&theme=dark](https://skillicons.dev/icons?i=html,css,js,nodejs,fastapi\&theme=dark)" /> \</p>
+
+### ⚙️ Development Environment & Tools
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,bash&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,bash\&theme=dark)" /> \</p>
 
 ---
 
@@ -46,14 +46,7 @@ Currently diving deeper into Data Structures & Algorithms, Python OOP, OpenCV an
 
 ## 🤝 Let's Connect
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/Gauri-Banka](https://github.com/Gauri-Banka)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/gauri-banka-073a61362/](https://www.linkedin.com/in/gauri-banka-073a61362/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://github.com/Gauri-Banka](https://github.com/Gauri-Banka)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/gauri-banka-073a61362/](https://www.linkedin.com/in/gauri-banka-073a61362/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
 ---
 
