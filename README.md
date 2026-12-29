@@ -22,39 +22,32 @@
 
 ### 🛠️ my survival kit (things i work with & explore)
 
-**💻 programming languages**
 
+### 💻 programming languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,c,js&theme=dark" />
 </p>
 
-**🤖 robotics & computer vision**
-
+### 🤖 robotics & embedded systems
 <p>
-  <img src="https://img.shields.io/badge/ROS_2-Humble-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/MuJoCo-Simulation-303030?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=ros,opencv,arduino&theme=dark" />
 </p>
 
-**📐 CAD & engineering design**
-
+### 📐 CAD & engineering design
 <p>
-  <img src="https://img.shields.io/badge/AutoCAD-E51937?style=for-the-badge&logo=autocad&logoColor=white" />
-  <img src="https://skillicons.dev/icons?i=blender&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=autocad,blender&theme=dark" />
 </p>
 
-**🌐 web development**
-
+### 🌐 web development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs&theme=dark" />
 </p>
 
-**🐧 development tools & environment**
-
+### 🐧 tools & environment
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,ubuntu,bash&theme=dark" />
 </p>
+
 
 ---
 
