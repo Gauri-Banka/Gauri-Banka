@@ -1,5 +1,5 @@
 
-<h1 align="center">hey there, i'm gauri! ✨</h1>
+<h1 align="center">Hey there, I'm Gauri! ✨</h1>
 
 <p align="center">
   mechatronics student | robotics enthusiast | learning by building 🤖
