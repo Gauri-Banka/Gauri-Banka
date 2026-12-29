@@ -1,66 +1,83 @@
 
-# 👋 Hey, I'm Gauri Banka!
+<h1 align="center">hey there, i'm gauri! ✨</h1>
 
-### 🤖 Mechatronics | Robotics & Automation | Embedded Systems
+<p align="center">
+  mechatronics student | robotics enthusiast | learning by building 🤖
+</p>
 
-I'm a second-year B.Tech student (4th Semester) at Banasthali Vidyapith, passionate about robotics, intelligent systems and automation. I enjoy experimenting with technology, building things, and learning how hardware and software work together.
+<p align="center">
+  welcome to my little corner of github! i'm a 2nd-year b.tech student (4th semester) at banasthali vidyapith, exploring robotics, automation and the intersection of hardware and software.
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+### 🌱 a little about me
 
-### 💻 Programming Languages
+- 🤖 interested in robotics, autonomous systems and intelligent automation
+- ⚙️ love experimenting with hardware, simulation and code
+- 🐧 ubuntu is my happy place
+- 💡 always curious about how things work (and occasionally why they don't!)
 
-<p align="left">
+---
+
+### 🛠️ my survival kit (things i work with & explore)
+
+**💻 programming languages**
+
+<p>
   <img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" />
 </p>
 
-### 🤖 Robotics, Simulation & Computer Vision
+**🤖 robotics & computer vision**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=opencv,blender&theme=dark" />
-</p>
-
-<p align="left">
+<p>
   <img src="https://img.shields.io/badge/ROS_2-Humble-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/MuJoCo-Robotics_Simulation-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/MuJoCo-Simulation-303030?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
 </p>
 
-### 🌐 Web Development
+**📐 CAD & engineering design**
 
-<p align="left">
+<p>
+  <img src="https://img.shields.io/badge/AutoCAD-E51937?style=for-the-badge&logo=autocad&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=blender&theme=dark" />
+</p>
+
+**🌐 web development**
+
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark" />
 </p>
 
-### ⚙️ Development Environment & Tools
+**🐧 development tools & environment**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&theme=dark" />
 </p>
 
 ---
 
-## 🌱 Currently Exploring
+### 🌿 currently exploring
 
-Currently diving deeper into Data Structures & Algorithms, Python OOP, OpenCV and computer vision. Also exploring ROS 2, MuJoCo, autonomous navigation and intelligent robotic systems through hands-on development.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gauri-Banka&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauri-Banka&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gauri-Banka&theme=tokyonight&hide_border=true" />
-</p>
+diving deeper into DSA, Python OOP and computer vision while experimenting with ROS 2, MuJoCo and autonomous robotics. always learning something new and trying to turn that knowledge into something real.
 
 ---
 
-## 🤝 Let's Connect
+### 📊 my github corner
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gauri-Banka&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauri-Banka&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=Gauri-Banka&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 💌 let's be mutuals!
 
 <p align="left">
   <a href="https://github.com/Gauri-Banka">
@@ -74,9 +91,5 @@ Currently diving deeper into Data Structures & Algorithms, Python OOP, OpenCV an
 ---
 
 <p align="center">
-  <i>"Learning by building, one experiment at a time."</i> 🚀
-</p>
-
-<p align="center">
-  ⭐ Thanks for stopping by!
+  "it's not magic, it's just me debugging for the 47th time" 💻
 </p>
