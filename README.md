@@ -5,7 +5,6 @@
 I'm a second-year B.Tech student (4th Semester) at Banasthali Vidyapith, passionate about robotics, intelligent systems and automation. I enjoy experimenting with technology, building things, and learning how hardware and software work together.
 
 ---
-
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
